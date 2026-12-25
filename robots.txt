@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crispandcrave.pages.dev/sitemap.xml
